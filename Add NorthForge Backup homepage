@@ -1,0 +1,84 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NorthForge Backup</title>
+<style>
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    background: #101318;
+    color: #e5e7eb;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+main {
+    max-width: 850px;
+    margin: 70px auto;
+    padding: 30px;
+}
+h1 { color: #f0b35a; font-size: 42px; }
+h2 { color: #f0b35a; }
+section {
+    background: #1b2028;
+    border: 1px solid #303743;
+    border-radius: 12px;
+    padding: 25px;
+    margin: 20px 0;
+}
+a { color: #f0b35a; }
+footer {
+    margin-top: 40px;
+    color: #9ca3af;
+    font-size: 14px;
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+    <h1>NorthForge Backup</h1>
+    <p>NorthForge Engineering System</p>
+    <p>Automated Backup &amp; Data Protection</p>
+</header>
+
+<section>
+    <h2>About the application</h2>
+    <p>NorthForge Backup is a privately operated backup
+    application designed to protect NorthForge system
+    files, databases and configuration data.</p>
+    <p>The application is intended for personal
+    infrastructure management.</p>
+</section>
+
+<section>
+    <h2>Google Drive integration</h2>
+    <p>Google Drive integration is intended to provide
+    automated off-site backup storage using the
+    authorized user's Google Drive account.</p>
+    <p>The application requests limited access to
+    files created or authorized for use by the
+    application.</p>
+</section>
+
+<section>
+    <h2>Privacy and legal information</h2>
+    <p><a href="privacy.html">Privacy Policy</a></p>
+    <p><a href="terms.html">Terms of Service</a></p>
+</section>
+
+<section>
+    <h2>Contact</h2>
+    <p>Developer and administrator: NorthForge</p>
+    <p><a href="mailto:mateuszlubin@gmail.com">
+    mateuszlubin@gmail.com</a></p>
+</section>
+
+<footer>
+    &copy; 2026 NorthForge Engineering System.
+    All rights reserved.
+</footer>
+</main>
+</body>
+</html>
